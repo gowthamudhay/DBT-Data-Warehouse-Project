@@ -1,0 +1,41 @@
+[0m20:56:07.991010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78baab6385f0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78baaaae8830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x78baab5d4230>]}
+
+
+============================== 20:56:07.997922 | bc75eea9-7542-438c-8311-4db0ad6e7504 ==============================
+[0m20:56:07.997922 [info ] [MainThread]: Running with dbt=1.11.8
+[0m20:56:07.999161 [debug] [MainThread]: running dbt with arguments {'log_path': 'logs', 'empty': 'None', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'printer_width': '80', 'no_print': 'None', 'debug': 'False', 'use_colors': 'True', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/root/.dbt', 'fail_fast': 'False', 'invocation_command': 'dbt init ecommerce_dw', 'partial_parse': 'True', 'static_parser': 'True', 'log_format': 'default', 'use_experimental_parser': 'False', 'warn_error': 'None', 'write_json': 'True', 'quiet': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_cache_events': 'False', 'version_check': 'True'}
+[0m20:56:08.077590 [info ] [MainThread]: Creating dbt configuration folder at /root/.dbt
+[0m20:56:08.079796 [debug] [MainThread]: Starter project path: /usr/local/lib/python3.12/dist-packages/dbt/include/starter_project
+[0m20:56:08.083856 [info ] [MainThread]: 
+Your new dbt project "ecommerce_dw" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m20:56:08.084596 [info ] [MainThread]: Setting up your profile.
+[0m20:56:12.222248 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": false, "command_wall_clock_time": 4.37631, "process_in_blocks": "21664", "process_kernel_time": 0.389479, "process_mem_max_rss": "131524", "process_out_blocks": "10864", "process_user_time": 4.791688}
+[0m20:56:12.224523 [debug] [MainThread]: Command `dbt init` failed at 20:56:12.224029 after 4.38 seconds
+[0m20:56:12.225516 [debug] [MainThread]: Flushing usage events
+[0m20:56:12.287256 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:56:21.640157 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec5fba38a10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec5fae40d40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec5fb26e630>]}
+
+
+============================== 20:56:21.646792 | 2d178a34-fbbd-4ed5-8e9f-18c6ea107b43 ==============================
+[0m20:56:21.646792 [info ] [MainThread]: Running with dbt=1.11.8
+[0m20:56:21.648315 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'target_path': 'None', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'use_experimental_parser': 'False', 'partial_parse': 'True', 'warn_error': 'None', 'fail_fast': 'False', 'profiles_dir': '/root/.dbt', 'debug': 'False', 'introspect': 'True', 'printer_width': '80', 'empty': 'None', 'version_check': 'True', 'indirect_selection': 'eager', 'static_parser': 'True', 'quiet': 'False', 'invocation_command': 'dbt init ecommerce_dw', 'log_path': 'logs', 'use_colors': 'True', 'log_cache_events': 'False'}
+[0m20:56:21.664647 [info ] [MainThread]: A project called ecommerce_dw already exists here.
+[0m20:56:21.666439 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 0.18044569, "process_in_blocks": "0", "process_kernel_time": 0.274664, "process_mem_max_rss": "127928", "process_out_blocks": "0", "process_user_time": 4.301914}
+[0m20:56:21.667490 [debug] [MainThread]: Command `dbt init` succeeded at 20:56:21.667287 after 0.18 seconds
+[0m20:56:21.668266 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec6004bb890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec5fbbb4ce0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7ec5fac822d0>]}
+[0m20:56:21.669083 [debug] [MainThread]: Flushing usage events
+[0m20:56:21.705173 [debug] [MainThread]: An error was encountered while trying to flush usage events
